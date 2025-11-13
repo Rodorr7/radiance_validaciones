@@ -1,0 +1,19 @@
+## materials.rad
+
+## suelo difuso (albedo 0.30)
+void plastic suelo_30
+0
+0
+5 0.3 0.3 0.3 0 0
+
+## default material
+void plastic sketchup_default_material
+0
+0
+5 0.4 0.4 0.4 0 0
+
+## undefined material modulo
+void alias modulo sketchup_default_material
+
+
+

@@ -1,0 +1,22 @@
+# Archivos gigantes / derivados de Radiance
+*.smx
+*.mtx
+*.oct
+*.amb
+*.unf
+*.ill
+*.hdr
+*.pic
+*.log
+
+# Carpetas de salida típicas
+octrees/
+matrices/
+images/
+logfiles/
+series/
+
+# Otros
+__pycache__/
+.vscode/
+.DS_Store

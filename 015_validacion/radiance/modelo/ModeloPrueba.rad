@@ -1,0 +1,5 @@
+!xform skies/Boulder_CO_1108_1330.sky 
+!xform ./materials.rad
+
+
+!xform objects/modulo.rad

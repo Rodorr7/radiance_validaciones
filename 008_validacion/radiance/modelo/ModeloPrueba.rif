@@ -1,0 +1,29 @@
+# scene options file for rad
+
+QUALITY=     medium
+DETAIL=      medium
+VARIABILITY= high
+INDIRECT=    2
+PENUMBRAS=   true
+
+PICTURE=     images/
+RESOLUTION=  1616 944
+ZONE=        exterior 0 0.0 0 0.0 0 0.0
+EXPOSURE=    -2
+
+REPORT=      0 logfiles/unnamed_scene.log
+AMBFILE=     ambfiles/ModeloPrueba.amb
+OCTREE=      octrees/ModeloPrueba.oct
+scene=       ModeloPrueba.rad
+
+render=      
+
+oconv=      -w
+
+materials=    materials.rad
+
+view=  unnamed_view -vf views/unnamed_view.vf
+
+objects=	skies/Boulder_CO_1108_1330.sky
+## scene object files (total=1)
+objects=	objects/modulo.rad
